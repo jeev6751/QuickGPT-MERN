@@ -130,3 +130,44 @@ Code0 usage and independent verification activities will be documented here.
 
 - Credit purchases are currently simulated. No real payment gateway processes transactions.
 - Additional limitations will be documented as identified during testing.
+
+
+## AI-Assisted Development (Code0)
+
+Code0 was used as an AI development assistant to understand the existing codebase, review implementation logic, identify potential issues, and improve code quality. Its suggestions were reviewed and independently checked before being accepted.
+
+### Activity 1: Understanding Project Architecture
+
+- **Task:** Analyzed the overall MERN application architecture, including frontend, backend, API routes, controllers, models, and database connectivity.
+- **How Code0 helped:** Helped explain how different components of the application interact with each other.
+- **Independent verification:** Reviewed the project folder structure, Express routes, controllers, and MongoDB connection configuration.
+- **Outcome:** Improved understanding of the application's overall architecture and request flow.
+
+### Activity 2: Reviewing Backend API Implementation
+
+- **Task:** Reviewed Express API routes and controller logic.
+- **How Code0 helped:** Helped explain API responsibilities, request handling, and communication between routes and controllers.
+- **Independent verification:** Compared the suggestions with the actual route and controller implementations.
+- **Outcome:** Improved understanding of backend API organization and functionality.
+
+### Activity 3: Reviewing Database Models
+
+- **Task:** Examined MongoDB schemas and Mongoose models.
+- **How Code0 helped:** Helped understand how application data is structured and stored.
+- **Independent verification:** Checked the model definitions and their usage in backend controllers.
+- **Outcome:** Improved understanding of database structure and data relationships.
+
+### Activity 4: Debugging and Error Analysis
+
+- **Task:** Reviewed application configuration and runtime errors.
+- **How Code0 helped:** Assisted in understanding potential configuration issues involving environment variables, database connectivity, and API integration.
+- **Independent verification:** Checked environment variable names, MongoDB connection configuration, and application startup logs.
+- **Outcome:** Improved understanding of configuration management and debugging.
+
+### Activity 5: Code Quality and Maintainability
+
+- **Task:** Reviewed the project organization and code structure.
+- **How Code0 helped:** Provided suggestions for improving code readability, organization, and maintainability.
+- **Independent verification:** Reviewed the existing implementation and evaluated suggestions before applying any changes.
+- **Outcome:** Better understanding of maintainable MERN application development.
+
